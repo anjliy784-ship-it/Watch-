@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #081b29;
+}
+.clockContainer{
+    background-color: #0B2239;
+    color: #00F7FF;
+    box-shadow: 0 0 20px #00E5FF;
+    width: 350px;
+    height: 350px;
+    border: 2px solid #0B2239;
+    border-radius: 50%;
+    position: relative;
+}
+
+.hourHand,
+.minuteHand,
+.secondHand,
+.centerDot{
+   position: absolute;
+   left: 50%;
+   top: 50%;
+
+   transform: translate(-50%,-50%);
+
+}
+.clockContainer span{
+    position: absolute;
+    transform:rotate(calc(30deg *var(--i)));
+    inset: 12px;
+    text-align: center;
+    
+}
+.clockContainer span b {
+    transform: rotate(calc(-30deg* var(--i)));
+    display: inline-block;
+    font-size: 20px;
+}
+.hourHand{
+    width: 80px;
+    height: 4px;
+    background: #ffff;
+    transform-origin: left;
+}
+.minuteHand{
+    width: 100px;
+    height: 3px;
+    background: cyan;
+    transform-origin: left;
+}
+
+
+.secondHand{
+    width: 120px;
+    height: 2px;
+    background: red;
+    transform-origin: left;
+}
+
+.hand{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
